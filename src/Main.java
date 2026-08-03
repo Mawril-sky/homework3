@@ -13,12 +13,12 @@ public class Main {
         System.out.println("Значение переменной b c типом byte равно " +b);
         System.out.println("Значение переменной c c типом short равно " + c);
         System.out.println("Значение переменной d c типом long равно " + d);
-        System.out.println("Значение переменной e c типом int равно " + e);
+        System.out.println("Значение переменной e c типом float равно " + e);
         System.out.println("Значение переменной f c типом double равно " + f);
 
 //Задание 2
         byte g = 67;
-        double h = 27.12f;
+        double h = 27.12;
         long q = 987678965549L;
         float w = 2.786f;
         short t = 569;
